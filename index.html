@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navbar Gaming</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:linear-gradient(90deg,#0f0f1a,#111827);
+    position:relative;
+}
+
+/* LOGO */
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#ff3c5f;
+}
+
+/* NAV LINKS */
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+/* CATÉGORIES */
+.dropdown{
+    position:relative;
+}
+
+.dropdown-btn{
+    cursor:pointer;
+    color:white;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.dropdown-btn:hover{
+    color:#00f7ff;
+    text-shadow:0 0 10px #00f7ff;
+}
+
+.dropdown-content{
+    position:absolute;
+    top:35px;
+    left:0;
+    background:#1f2937;
+    padding:15px;
+    border-radius:8px;
+    display:none;
+    flex-direction:column;
+    min-width:200px;
+    box-shadow:0 0 15px #000;
+}
+
+.dropdown-content a{
+    color:white;
+    text-decoration:none;
+    padding:8px 0;
+    transition:0.3s;
+}
+
+.dropdown-content a:hover{
+    color:#00f7ff;
+}
+
+.dropdown.active .dropdown-content{
+    display:flex;
+}
+
+/* SEARCH */
+.search-box{
+    position:relative;
+}
+
+.search-input{
+    padding:8px 35px 8px 15px;
+    border-radius:20px;
+    border:none;
+    outline:none;
+    background:#1f2937;
+    color:white;
+    width:0;
+    transition:0.4s;
+}
+
+.search-box.active .search-input{
+    width:180px;
+}
+
+.search-icon{
+    position:absolute;
+    right:10px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    color:white;
+}
+
+/* MOBILE */
+.menu-toggle{
+    display:none;
+    font-size:24px;
+    cursor:pointer;
+    color:white;
+}
+
+@media(max-width:768px){
+    .nav-links{
+        position:absolute;
+        top:70px;
+        right:0;
+        background:#111827;
+        flex-direction:column;
+        width:200px;
+        padding:20px;
+        display:none;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">⚡ Brainrot</div>
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<nav class="nav-links" id="navLinks">
+
+<div class="dropdown" id="dropdown">
+    <div class="dropdown-btn" onclick="toggleDropdown()">Catégories ▾</div>
+    <div class="dropdown-content">
+        <a href="#">Battle Royale</a>
+        <a href="#">Codes Fortnite</a>
+        <a href="#">Minecraft</a>
+        <a href="#">Jeux Sandbox</a>
+    </div>
+</div>
+
+<div class="search-box" id="searchBox">
+    <input type="text" class="search-input" placeholder="Rechercher...">
+    <span class="search-icon" onclick="toggleSearch()">🔎</span>
+</div>
+
+</nav>
+
+</header>
+
+<script>
+
+/* DROPDOWN */
+function toggleDropdown(){
+    document.getElementById("dropdown").classList.toggle("active");
+}
+
+/* SEARCH */
+function toggleSearch(){
+    document.getElementById("searchBox").classList.toggle("active");
+}
+
+/* MOBILE MENU */
+function toggleMenu(){
+    document.getElementById("navLinks").classList.toggle("active");
+}
+
+</script>
+
+</body  <section class="brainrot-container">
+
+<h1>🔥 Tous les Codes Map Steal the Brainrot sur Fortnite (Février 2026)</h1>
+
+<p>
+Fortnite ne se limite plus à son Battle Royale classique. Le titre d’Epic Games est devenu une véritable plateforme où la communauté propose sans cesse de nouvelles expériences.
+Parmi elles, la carte <strong>Steal the Brainrot</strong> rencontre un immense succès.
+</p>
+
+<p>
+Inspirée des modes tycoon, elle repose sur une mécanique simple mais addictive : accumuler et protéger des Brainrots, de petites créatures générant des revenus.
+</p>
+
+<p>
+Mais au-delà du gameplay de base, la carte cache une autre richesse : des <strong>codes secrets</strong> permettant de déclencher des bonus exclusifs.
+Ces combinaisons offrent un avantage stratégique : invocation de créatures spéciales, amélioration des machines ou bonus serveur.
+</p>
+
+<hr>
+
+<h2>💻 Comment utiliser les codes Steal the Brainrot ?</h2>
+
+<p>
+Rendez-vous au terminal numérique situé dans la boutique ou près de la roue Galaxy Spin.
+Entrez le code puis validez.
+</p>
+
+<ul>
+<li>✔️ Bonus de chance serveur</li>
+<li>✔️ Apparition de Brainrots rares</li>
+<li>✔️ Accès à la machine d’amélioration</li>
+</ul>
+
+<hr>
+
+<h2>📜 Codes Actifs (Février 2026)</h2>
+
+<ul>
+<li><strong>123765</strong> → Passe le temps de la machine</li>
+<li><strong>848984</strong> → Brainrot Secret</li>
+<li><strong>913134</strong> → Love Llama Rot</li>
+<li><strong>481929</strong> → Brainrot Secret</li>
+<li><strong>878712</strong> → Passe le temps</li>
+<li><strong>015001</strong> → Love Llama Rot</li>
+<li><strong>871485</strong> → Toxic Llama Rot</li>
+<li><strong>994817</strong> → Dernier Brainrot Christmas Craft</li>
+<li><strong>987651</strong> → Toxic Llama Rot</li>
+<li><strong>676767</strong> → Ferinsini Luckini</li>
+<li><strong>481506</strong> → Christmas Grande Lucky Rot Brainrot God</li>
+<li><strong>007512</strong> → Christmas Llama Rot</li>
+<li><strong>941865</strong> → Christmas Llama Rot</li>
+</ul>
+
+<hr>
+
+<h2>❌ Codes Expirés</h2>
+
+<p>Exemples :</p>
+
+<ul>
+<li>586886 → Lucky Rot Secret</li>
+<li>970607 → Brainrot Secret</li>
+<li>673967 → 4x Server Luck</li>
+<li>911405 → Passe le temps machine</li>
+<li>1507 → Brainrot God</li>
+<li>3000 → Double chance serveur</li>
+</ul>
+
+<p><em>La liste complète des codes expirés est disponible plus bas sur la page.</em></p>
+
+<hr>
+
+<h2>⚠️ Points importants</h2>
+
+<ul>
+<li>Un code est utilisable une seule fois par joueur.</li>
+<li>Certains codes sont désactivés pendant les événements.</li>
+<li>Activez les bonus de chance avant de chercher des Brainrots rares.</li>
+</ul>
+
+<hr>
+
+<h2>❓ FAQ – Steal the Brainrot</h2>
+
+<h3>Qu’est-ce que Steal the Brainrot ?</h3>
+<p>
+Une carte créative type tycoon où les joueurs accumulent des Brainrots pour générer des revenus.
+</p>
+
+<h3>Peut-on réutiliser un code ?</h3>
+<p>
+Non, chaque code est utilisable une seule fois par joueur.
+</p>
+
+<h3>Quels sont les meilleurs codes ?</h3>
+<p>
+Les codes 3000 et 0108 pour la chance serveur.
+Les codes 1507, 1912 et 7346 pour obtenir un Brainrot God.
+</p>
+
+<h3>Les codes fonctionnent-ils pendant les événements ?</h3>
+<p>
+Pas toujours. Certains sont temporairement désactivés.
+</p>
+
+<hr>
+
+<div class="spidkey-box">
+<h2>🛒 Boutique SpidKey</h2>
+<p>
+Achetez des Lucky Rot Secret, Ferinsini Lukini ou Brainrot Secret pour Rebirth.
+</p>
+<a href="#" class="spid-btn">CLIQUE ICI</a>
+</div>
+
+</section>>
+</html>
